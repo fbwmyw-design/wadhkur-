@@ -1,4 +1,74 @@
-<img width="1920" height="1080" alt="POllVzznuhdACaJg3p8H8ssNx5PfdDpad4r7fG9ILNA" src="https://github.com/user-attachments/assets/7be13cb9-acc0-4eec-8c05-e26e4076c5bf" />
+<!-- When you publish a future release: update the version numbers and the tag V3.12 in the two download button links below -->
 
-<img width="1264" height="2629" alt="Screenshot_20261227_210331_com_wadhkur_app_MainActivity" src="https://github.com/user-attachments/assets/dbbe7aa8-e716-4109-abb7-047a6f598ce4" />
+# 🌿 Wadhkur
 
+**A completely free app for Windows & Android that reminds you of Allah throughout your day:** a small, elegant window appears on your screen with an authentic dhikr from the Qur'an or the Sunnah **along with its source**, at intervals you choose yourself.
+
+![Downloads](https://img.shields.io/github/downloads/fbwmyw-design/wadhkur-/total?style=flat-square)
+
+## 📥 Download
+
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-v3.12-6B8E3E?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/fbwmyw-design/wadhkur-/releases/download/V3.12/Wadhkur-3.12.exe)
+
+[![Download for Android](https://img.shields.io/badge/Download_for_Android-v1.5-388E3C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/fbwmyw-design/wadhkur-/releases/download/V3.12/Wadhkur-1.5.apk)
+
+[![Support on Ko-fi](https://img.shields.io/badge/Support_on_Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/wadhkur)
+
+☕ **Supporting via Ko-fi is completely optional** — the app is free and will always remain free: [https://ko-fi.com/wadhkur](https://ko-fi.com/wadhkur)
+
+> All releases and files: [Releases page](https://github.com/fbwmyw-design/wadhkur-/releases/latest)
+
+---
+
+## 📸 Screenshots
+
+**Windows**
+
+<img width="900" alt="Wadhkur app on Windows" src="https://github.com/user-attachments/assets/7be13cb9-acc0-4eec-8c05-e26e4076c5bf" />
+
+**Android**
+
+<img width="300" alt="Wadhkur app on Android" src="https://github.com/user-attachments/assets/dbbe7aa8-e716-4109-abb7-047a6f598ce4" />
+
+---
+
+## ✨ Features
+
+- **134 authentic adhkar with their sources:** 61 from the Qur'an and 73 from the Sunnah (hadith and supplications), each with its source shown below it.
+- **10 languages:** Arabic, English, French, Spanish, Turkish, Urdu, Persian, Indonesian, Bengali, and Hindi — with an interface that automatically follows your device language.
+- **Fully customizable appearance:** window colors, font, font size, and dark mode, with a live preview.
+- **Full control over reminders:** interval, how long the dhikr stays on screen, random or sequential order, and your own custom adhkar.
+- **Complete privacy:** works fully offline, no account, no tracking.
+- **Completely free:** no ads ever — with optional support via Ko-fi for those who wish.
+
+---
+
+## 🚀 How to run it
+
+### 🖥️ Windows
+
+1. Download the **Wadhkur-3.12.exe** file from the download button above.
+2. Double-click the file and the app will open directly — no installation needed.
+3. From the Appearance settings page, change the colors, font, size, and dark mode to your liking.
+
+> **Note:** On first run, Windows may show a blue SmartScreen warning because the file is unsigned. Click **More info**, then **Run anyway** — this is normal for any unsigned free app.
+
+### 📱 Android
+
+1. Download the **Wadhkur-1.5.apk** file from the download button above.
+2. Open the file and install it (your phone may ask once to allow installation from the browser).
+3. Open the app and the adhkar will start appearing on your screen.
+
+---
+
+## ☕ Support development (optional)
+
+The app is free and will always remain free. Support is completely optional and does not unlock any locked features:
+
+https://ko-fi.com/wadhkur
+
+---
+
+> "And remember your Lord when you forget." — Qur'an 18:24
+
+> "Whoever guides someone to goodness gets the same reward" — share the app with those you love, and may you be rewarded for it by Allah 🤍
