@@ -18,6 +18,14 @@
 
 > All releases and files: [Releases page](https://github.com/fbwmyw-design/wadhkur-/releases/latest)
 
+## ⭐ Rate & feedback
+
+If Wadhkur benefits you, please **star this repository** at the top of the page. It is the simplest rating and helps others discover the app.
+
+💬 **Comments and suggestions:** [Join the discussion here](https://github.com/fbwmyw-design/wadhkur-/discussions)
+
+🐛 **Found a bug:** [Open a bug report](https://github.com/fbwmyw-design/wadhkur-/issues/new?title=%5BBug%5D&body=Please%20describe%20the%20problem%20and%20your%20device%20(Windows%20or%20Android)%3A%0A%0A)
+
 ---
 
 ## 📸 Screenshots
