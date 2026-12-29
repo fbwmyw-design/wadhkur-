@@ -35,7 +35,7 @@
 ## ✨ Features
 
 - **134 authentic adhkar with their sources:** 61 from the Qur'an and 73 from the Sunnah (hadith and supplications), each with its source shown below it.
-- **10 languages:** Arabic, English, French, Spanish, Turkish, Urdu, Persian, Indonesian, Bengali, and Hindi — with an interface that automatically follows your device language.
+- **10 languages:** Arabic 🇸🇦، English 🇬🇧، French 🇫🇷، Spanish 🇪🇸، Turkish 🇹🇷، Urdu 🇵🇰، Persian 🇮🇷، Indonesian 🇮🇩، Bengali 🇧🇩، Hindi 🇮🇳. — with an interface that automatically follows your device language.
 - **Fully customizable appearance:** window colors, font, font size, and dark mode, with a live preview.
 - **Full control over reminders:** interval, how long the dhikr stays on screen, random or sequential order, and your own custom adhkar.
 - **Complete privacy:** works fully offline, no account, no tracking.
