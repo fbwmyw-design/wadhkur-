@@ -36,7 +36,7 @@ If Wadhkur benefits you, please **star this repository** using the **Star** butt
 
 **Android**
 
-<img width="300" alt="Wadhkur app on Android - version 2.0" src="android-screenshot-2.0.png" />
+<<img width="625" height="1280" alt="image" src="https://github.com/user-attachments/assets/e4df854e-5817-485b-ba3d-f349d52777c4" />
 
 ---
 
